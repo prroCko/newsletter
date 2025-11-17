@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center;
+  gap: 40px;
+  background: whitesmoke;
+}
+
+p {
+  color: #787276;
+}
+
+img {
+  height: 50px;
+  width: 80px;
+}
+
+.main-text {
+  width: 100%;
+  max-width: 800px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.main-text h1 {
+  margin-bottom: 20px;
+  font-size: 50px;
+}
+
+.main-text p {
+  font-size: 25px;
+}
+
+.window {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px #787276;
+  max-width: 500px;
+  width: 100%;
+  background: white;
+}
+
+input {
+  height: 50px;
+  width: 100%;
+  border-radius: 10px;
+}
+
+input[type="submit"] {
+  background: #4fa9ff;   /* azul claro */
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  border: none;
+}
+
+input[type="email"]::placeholder {
+  text-align: center;
+  color: #b0b0b0; /* opcional: placeholder más elegante */
+}
+
+input[type="email"] {
+  text-align: center;
+}
